@@ -25,7 +25,7 @@
 	},
 	"devDependencies": {
 		"prettier-package-json": "^2.8.0",
-		"semantic-release": "^26.0.2"
+		"semantic-release": "^26.0.3"
 	},
 	"keywords": [
 		"move elevator",
