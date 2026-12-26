@@ -17,9 +17,9 @@
 		"test": "node --test"
 	},
 	"peerDependencies": {
-		"@stylistic/stylelint-plugin": "^6.1.0",
+		"@stylistic/stylelint-plugin": "^6.1.1",
 		"postcss-scss": "^4.0.9",
-		"stylelint": "^18.2.0",
+		"stylelint": "^18.3.0",
 		"stylelint-order": "^9.0.0",
 		"stylelint-scss": "^7.5.0"
 	},
