@@ -21,7 +21,7 @@
 		"postcss-scss": "^4.0.9",
 		"stylelint": "^18.3.0",
 		"stylelint-order": "^9.0.0",
-		"stylelint-scss": "^7.5.0"
+		"stylelint-scss": "^7.6.0"
 	},
 	"devDependencies": {
 		"prettier-package-json": "^2.8.0",
